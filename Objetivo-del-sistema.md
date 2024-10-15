@@ -8,4 +8,4 @@
 
 | *Código*     | *Desarrollo de una interfaz amigable*                                                                                 | *Estabilidad* | *Comentarios* |
 |--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–03       | El sistema gestionara la interfaz de usuario, asegurando que sea intuitiva y facilite el acceso a los servicios de micropréstamos. | Alta           |  |
+| OBJ–03       | El sistema gestionara la interfaz de usuario, asegurando que sea intuitiva y facilite el acceso a los servicios de micropréstamos aportaciónes, seguimientos y la recepción de actualizaciones. | Alta           |  |

@@ -1,6 +1,11 @@
-| Código | Descripción                                                                                               | Estabilidad | Comentario                                           |
-|--------|-----------------------------------------------------------------------------------------------------------|-------------|-----------------------------------------------------|
-| 001    | Facilitar el acceso a servicios financieros en comunidades rurales a través de la plataforma de micropréstamos. | Alta        |                                                      |
-| 002    | Solución para la falta de historial crediticio en comunidades rurales.                                   | Media       | Necesita mecanismos de evaluación alternativos.     |
-| 003    | Implementación de infraestructura bancaria a través de tecnología descentralizada.                       | Alta        | Facilita transacciones seguras y rápidas.           |
-| 004    | Monitoreo y evaluación continua del sistema para asegurar su funcionamiento.                             | Alta        | Ayuda a identificar áreas de mejora y ajustar la plataforma. |
+| *Código*     | *Facilitar acceso a micropréstamos*                                                                                 | *Estabilidad* | *Comentarios* |
+|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
+| OBJ–01       | La plataforma deberá permitir a los usuarios de comunidades rurales acceder a micropréstamos sin necesidad de un historial crediticio tradicional. | Alta           | Enfocado en la inclusión financiera. |
+
+| *Código*     | *Uso de tecnología blockchain*                                                                                        | *Estabilidad* | *Comentarios* |
+|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
+| OBJ–02       | La plataforma deberá utilizar tecnología blockchain para garantizar la transparencia y seguridad en las transacciones de micropréstamos. | Alta           | Mejora la confianza en el sistema. |
+
+| *Código*     | *Desarrollo de una interfaz amigable*                                                                                 | *Estabilidad* | *Comentarios* |
+|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
+| OBJ–03       | La plataforma deberá contar con una interfaz de usuario intuitiva que facilite la navegación y el acceso a servicios de micropréstamos. | Alta           | Considerar la capacitación de los usuarios. |

@@ -4,7 +4,7 @@
 
 | *Código*     | *Uso de tecnología blockchain*                                                                                        | *Estabilidad* | *Comentarios* |
 |--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–02       | El sistema deberá utilizar tecnología blockchain para garantizar la transparencia y seguridad en las transacciones de micropréstamos. | Alta           | |
+| OBJ–02       | El sistema deberá utilizar transparencia y seguridad en las transacciones de micropréstamos. | Alta           | |
 
 | *Código*     | *Desarrollo de una interfaz amigable*                                                                                 | *Estabilidad* | *Comentarios* |
 |--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|

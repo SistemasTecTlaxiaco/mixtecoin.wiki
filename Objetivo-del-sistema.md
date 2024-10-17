@@ -1,11 +1,9 @@
-| *Código*     | *Facilitar acceso a micropréstamos*                                                                                 | *Estabilidad* | *Comentarios* |
-|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–01       | El sistema deberá permitir a los usuarios de comunidades rurales acceder a micropréstamos sin necesidad de un historial crediticio tradicional. | Alta           |  |
-
-| *Código*     | *Gestión de uso*                                                                                        | *Estabilidad* | *Comentarios* |
-|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–02       | El sistema deberá utilizar transparencia y seguridad en las transacciones de micropréstamos. | Alta           | |
-
-| *Código*     | *Gestion de microprestamos*                                                                                 | *Estabilidad* | *Comentarios* |
-|--------------|----------------------------------------------------------------------------------------------------------------------|----------------|-----------------|
-| OBJ–03       | El sistema gestionara la interfaz de usuario, asegurando que sea intuitiva y facilite el acceso a los servicios de micropréstamos aportaciónes, seguimientos y la recepción de actualizaciones. | Alta           |  |
+| **Código**   | **Objetivo del sistema**                                                                                      | **Estabilidad** | **Comentarios** |
+|--------------|--------------------------------------------------------------------------------------------------------------|-----------------|-----------------|
+| **OBJ–01**   | **Gestionar usuarios de la plataforma**: El sistema deberá gestionar los usuarios de la plataforma de micropréstamos, permitiendo el registro de prestatarios, prestamistas, y administradores. Incluirá la verificación de identidad y creación de perfiles. | Alta           | Ninguno          |
+| **OBJ–02**   | **Gestionar solicitudes de préstamo**: El sistema deberá gestionar las solicitudes de micropréstamos de los usuarios, incluyendo la creación, aprobación, rechazo y seguimiento de las mismas. | Alta           | Ninguno          |
+| **OBJ–03**   | **Gestionar la reputación y el historial crediticio de los usuarios**: El sistema deberá almacenar y actualizar el historial de crédito y la reputación de cada usuario, basado en el historial de préstamos y pagos realizados. | Alta           | Ninguno          |
+| **OBJ–04**   | **Gestionar transacciones financieras descentralizadas**: El sistema deberá permitir la realización de transacciones financieras entre prestatarios y prestamistas a través de la blockchain, garantizando la seguridad y transparencia. | Alta           | Ninguno          |
+| **OBJ–05**   | **Gestionar contratos inteligentes**: El sistema deberá gestionar la creación y ejecución de contratos inteligentes que automaticen los acuerdos de préstamo y aseguren el cumplimiento de las condiciones pactadas. | Alta           | Ninguno          |
+| **OBJ–06**   | **Gestionar pagos y devoluciones**: El sistema deberá permitir a los usuarios realizar pagos de los préstamos y gestionar la devolución de fondos en caso de incumplimiento o pago anticipado. | Alta           | Ninguno          |
+| **OBJ–07**   | **Gestionar las contribuciones de inversores**: El sistema deberá gestionar las contribuciones de los prestamistas o inversores, permitiendo el seguimiento de las inversiones y la rentabilidad generada por los micropréstamos. | Alta           | Ninguno          |
